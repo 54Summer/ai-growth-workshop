@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI增长力体验版·练习助手"
+  short_description: "跟随《AI增长力》体验课程，画现状泳道图、追查主卡点并重构流程"
+  default_prompt: "请启动 $ai-growth-workshop，读取我的练习进度，从当前步骤开始。"
